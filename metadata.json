@@ -1,0 +1,6 @@
+{
+  "name": "DreamVault: Lost in Dreams",
+  "description": "A 7-level 2D dreamcore fantasy platformer starring Lumi the Dream Keeper. Recover lost dreams, uncover the DreamVault story, and restore the vault.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
